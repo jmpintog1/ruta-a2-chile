@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Ruta A2 Chile</title>
+  <style>
+    :root {
+      --bg: #171717;
+      --card: #212121;
+      --surface: #2C2C2C;
+      --border: #404040;
+      --text: #F5F5F5;
+      --muted: #A3A3A3;
+      --accent: #F59E0B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.75rem;
+      color: var(--text);
+    }
+    .meta {
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    h2 {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.15rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    .notice {
+      background-color: var(--surface);
+      border-left: 4px solid var(--accent);
+      padding: 0.9rem 1.1rem;
+      border-radius: 6px;
+      margin: 1.25rem 0;
+      font-size: 0.93rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      max-width: 720px;
+      margin: 1.25rem auto 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad</h1>
+    <p class="meta">Aplicación: <strong>Ruta A2 Chile</strong> &middot; Última actualización: 25 de diciembre de 2026</p>
+
+    <div class="notice">
+      <strong>Resumen rápido:</strong> Ruta A2 Chile no recopila, almacena en servidores externos, vende ni comparte tus datos personales. Todo tu progreso de estudio, datos de vehículo, fotos y documentos se guardan únicamente de forma local en tu propio dispositivo.
+    </div>
+
+    <h2>1. Aviso de independencia</h2>
+    <p>
+      <strong>Ruta A2 Chile</strong> es una herramienta privada e independiente de apoyo al estudio. No representa, no está afiliada ni cuenta con respaldo oficial de la Comisión Nacional de Seguridad de Tránsito (CONASET), el Ministerio de Transportes y Telecomunicaciones (MTT) ni del Gobierno de Chile.
+    </p>
+    <p>
+      El contenido normativo referencial se basa en fuentes públicas oficiales:
+    </p>
+    <ul>
+      <li>Biblioteca del Congreso Nacional — LeyChile (<a href="https://www.bcn.cl/leychile" target="_blank" rel="noopener noreferrer">bcn.cl/leychile</a>), incluyendo DFL-1 (Ley de Tránsito) y Ley N° 21.553.</li>
+      <li>CONASET (<a href="https://www.conaset.cl" target="_blank" rel="noopener noreferrer">conaset.cl</a>) — <em>Libro del Nuevo Conductor Profesional</em>.</li>
+      <li>Ministerio de Transportes y Telecomunicaciones (<a href="https://www.mtt.gob.cl" target="_blank" rel="noopener noreferrer">mtt.gob.cl</a>).</li>
+    </ul>
+
+    <h2>2. Datos que ingresa el usuario y dónde se guardan</h2>
+    <p>
+      Para funcionar, la aplicación permite registrar información de manera opcional (como nombre, código de identificación, año/datos del vehículo, fechas de vencimiento, progreso de ensayos, fotografía para el distintivo imprimible e imágenes de documentos en la Bóveda).
+    </p>
+    <ul>
+      <li><strong>Almacenamiento 100 % local:</strong> todos estos datos y archivos permanecen exclusivamente en la memoria interna de tu dispositivo (<em>localStorage</em> e <em>IndexedDB</em>).</li>
+      <li><strong>Sin servidores propios ni cuentas:</strong> el desarrollador no opera servidores que reciban tu información, ni solicita registro, contraseña, RUT ni ubicación GPS.</li>
+      <li><strong>Sin respaldo automático en la nube:</strong> la aplicación desactiva el respaldo automático de Android (<code>allowBackup="false"</code>) para evitar que tus documentos locales se copien automáticamente a servicios externos.</li>
+    </ul>
+
+    <h2>3. Permisos del dispositivo</h2>
+    <p>La aplicación solicita únicamente los permisos mínimos necesarios:</p>
+    <ul>
+      <li><strong>Acceso a Internet (<code>INTERNET</code>):</strong> se utiliza exclusivamente cuando decides abrir enlaces externos (fuentes legales oficiales o esta Política de Privacidad). La aplicación no envía telemetría ni datos de uso.</li>
+      <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>):</strong> permiso opcional utilizado únicamente para mostrar recordatorios locales configurados en tu propio dispositivo (por ejemplo, vencimiento de documentos). Puedes rechazarlo o desactivarlo en los ajustes de Android sin afectar el resto de la app.</li>
+    </ul>
+
+    <h2>4. Servicios de terceros, publicidad y analítica</h2>
+    <p>
+      En su versión 1.0, Ruta A2 Chile no muestra publicidad, no incluye rastreadores de analítica ni SDK de terceros que recopilen datos personales, y no procesa pagos dentro de la aplicación. Si al pulsar un enlace externo visitas sitios oficiales (como bcn.cl, conaset.cl o mtt.gob.cl), el tratamiento de datos en dichos sitios se rige por sus propias políticas de privacidad.
+    </p>
+
+    <h2>5. Control y eliminación de tus datos</h2>
+    <p>
+      Tienes control total sobre tu información en todo momento. Puedes eliminar todos los datos, fotos y progreso almacenados mediante la opción <strong>«Restablecer datos locales»</strong> dentro de los Ajustes de la aplicación, o simplemente desinstalándola desde tu dispositivo.
+    </p>
+
+    <h2>6. Cambios futuros y contacto</h2>
+    <p>
+      Si en futuras versiones se incorporan funciones que requieran procesamiento externo (como compras integradas a través de Google Play), esta Política de Privacidad será actualizada previamente antes de publicar la actualización.
+    </p>
+    <p>
+      Si tienes dudas sobre esta política o sobre el funcionamiento de la aplicación, puedes escribir a: <a href="mailto:jmpintog@gmail.com">jmpintog@gmail.com</a>.
+    </p>
+  </main>
+  <footer>Ruta A2 Chile &middot; Aplicación independiente de estudio</footer>
+</body>
+</html>
